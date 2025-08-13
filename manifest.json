@@ -1,0 +1,12 @@
+{
+  "name": "Controle de Faltas Supermercado Dona Marlene",
+  "short_name": "Faltas Supermercado",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#8b0000",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
